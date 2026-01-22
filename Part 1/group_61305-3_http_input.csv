@@ -1,0 +1,11 @@
+msg_id,app_protocol,src_app,dst_app,message,timestamp
+1,HTTP,client_browser,web_server,GET /index.html,0.001
+2,HTTP,web_server,client_browser,200 OK (index.html),0.02
+3,HTTP,client_browser,web_server,GET /style.css,0.15
+4,HTTP,web_server,client_browser,200 OK (style.css),0.17
+5,HTTP,client_browser,web_server,GET /script.js,0.3
+6,HTTP,web_server,client_browser,200 OK (script.js),0.33
+7,HTTP,client_browser,web_server,POST /login,0.6
+8,HTTP,web_server,client_browser,302 Redirect /home,0.65
+9,HTTP,client_browser,web_server,GET /home,0.8
+10,HTTP,web_server,client_browser,200 OK (home),0.83
